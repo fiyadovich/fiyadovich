@@ -74,18 +74,7 @@ Expected Graduation: July 2028
 - Hospital Management System developed using Java and Object-Oriented Programming.
 - Practical networking exercises using Cisco Packet Tracer.
 - Programming coursework involving Python, Java, Linux, HTML and C#.
-
-**GRC Portfolio**
-
-Check out my cybersecurity portfolio, featuring:
-- Risk assessment exercises
-- Security policy examples
-- NIST Cybersecurity Framework mapping
-- ISO 27001 mapping exercises
-- Incident response plans and playbooks
-
-🔗 [View my GRC Projects](https://github.com/fiyadovich/grc-projects)
-
+  
 ---
 
 ## 📫 Connect With Me
