@@ -1,34 +1,101 @@
 # Hi, I'm Firas Yasin 👋
-Cybersecurity student at APU × De Montfort University | Aspiring GRC Analyst  
-Focused on GRC, risk management, and security governance.
+
+### Cybersecurity Undergraduate | Aspiring SOC & GRC Analyst
+
+I'm a Cybersecurity undergraduate at **Asia Pacific University of Technology and Innovation (APU) × De Montfort University (DMU), UK**, working towards building a career in cybersecurity.
+
+I'm particularly interested in Security Operations Centre (SOC) operations, Governance, Risk & Compliance (GRC), network security, threat detection and incident response.
+
+I'm continuously developing my technical knowledge through academic coursework, cybersecurity training, practical labs and independent learning.
+
+---
 
 ## 🎓 Education
-- BSc Cybersecurity @ Asia Pacific University × De Montfort University (UK)
-- Year 2 | Expected Graduation: 2028
 
-## 📜 Certifications
-> Verified badges on [Credly](https://www.credly.com/users/fiyadovich)
+**BSc (Hons) Cybersecurity**  
+Asia Pacific University of Technology and Innovation × De Montfort University  
+Expected Graduation: July 2028
 
-- Cisco Introduction to Cybersecurity
-- Cisco Exploring Networking with Cisco Packet Tracer
-- ISC2 Candidate *(valid until May 2027)*
-- Cisco Computer Hardware Basics
-- IBM Cybersecurity Fundamentals
-- Cisco Networking Basics
-- IBM Governance, Risk, Compliance, and Data Privacy
-- IBM Vulnerability Management
+---
 
-## 💻 Hands-on Practice
-- TryHackMe: [FirasYasin](https://tryhackme.com/p/FirasYasin) , 200+ rooms completed
+## 🛡️ Areas of Interest
 
-## 📁 GRC Projects
-- [TryHackMe Writeups](https://github.com/fiyadovich/grc-projects/tree/main/tryhackme-writeups) — Room writeups covering SOC, threat intel, governance, and security fundamentals
-- [Risk Assessments](https://github.com/fiyadovich/grc-projects/tree/main/risk-assessments) — Mock risk assessments for fictional organisations
-- [Security Policies](https://github.com/fiyadovich/grc-projects/tree/main/security-policies) — Sample security policies and governance documents
-- [Compliance Frameworks](https://github.com/fiyadovich/grc-projects/tree/main/compliance-frameworks) — NIST CSF and ISO 27001 mapping exercises
-- [Incident Response](https://github.com/fiyadovich/grc-projects/tree/main/incident-response) — Incident response plans and playbooks
+- Security Operations Centre (SOC)
+- Governance, Risk & Compliance (GRC)
+- Network Security
+- Threat Detection and Incident Response
+- Vulnerability Management
+- Security Governance and Risk Management
 
-## 🔗 Connect
-- [LinkedIn](https://www.linkedin.com/in/fiyadovich/)
-- [Credly](https://www.credly.com/users/fiyadovich)
-- [TryHackMe](https://tryhackme.com/p/FirasYasin)
+---
+
+## 💻 Technical Knowledge
+
+- **Networking:** TCP/IP, switching, routing, IP addressing and network troubleshooting
+- **Cybersecurity:** Network defence, endpoint security, vulnerability management and ethical hacking fundamentals
+- **Programming:** Python, Java and C#
+- **Systems:** Operating systems and database fundamentals
+- **Tools:** Cisco Packet Tracer, TryHackMe and GitHub
+
+---
+
+## 🏅 Certifications & Professional Development
+
+### Cisco Networking Academy
+- Ethical Hacker
+- Endpoint Security
+- Cyber Threat Management
+- Network Defense
+- Operating Systems Basics
+- CCNA: Switching, Routing, and Wireless Essentials (Course Completion)
+- Network Technician Career Path Exam
+- Networking Basics
+- Introduction to Cybersecurity
+- Computer Hardware Basics
+- Additional networking and Cisco Packet Tracer coursework
+
+### IBM SkillsBuild
+- Cybersecurity Fundamentals
+- Vulnerability Management
+- System and Network Security
+- Governance, Risk, Compliance, and Data Privacy
+
+---
+
+## 🔬 Practical Learning & Projects
+
+**TryHackMe**
+- Level 13
+- 200+ rooms completed
+- Completed Network Technician and Junior Cybersecurity Analyst career paths.
+- Participated in Capture the Flag (CTF) challenges.
+
+**University Projects**
+- Hospital Management System developed using Java and Object-Oriented Programming.
+- Practical networking exercises using Cisco Packet Tracer.
+- Programming coursework involving Java and C#.
+
+**GRC Portfolio**
+
+Check out my cybersecurity portfolio, featuring:
+- Risk assessment exercises
+- Security policy examples
+- NIST Cybersecurity Framework mapping
+- ISO 27001 mapping exercises
+- Incident response plans and playbooks
+
+🔗 [View my GRC Projects](https://github.com/fiyadovich/grc-projects)
+
+---
+
+## 📫 Connect With Me
+
+- **LinkedIn:** [Firas Yasin](https://www.linkedin.com/in/fiyadovich/)
+- **TryHackMe:** [FirasYasin](https://tryhackme.com/p/FirasYasin)
+- **Credly:** [View my badges](https://www.credly.com/users/fiyadovich)
+
+---
+
+**Currently seeking cybersecurity internship opportunities for May 2027.**
+
+Always learning. Always improving. 🔐
