@@ -73,7 +73,7 @@ Expected Graduation: July 2028
 **University Projects**
 - Hospital Management System developed using Java and Object-Oriented Programming.
 - Practical networking exercises using Cisco Packet Tracer.
-- Programming coursework involving Java and C#.
+- Programming coursework involving Python, Java, Linux, HTML and C#.
 
 **GRC Portfolio**
 
